@@ -1,191 +1,147 @@
+<img src="img/tasker.png" width="120" alt="The Tasker robot icon">
+
 # Tasker
 
-Tasker is a kanban board and run queue for AI coding agents inside VS Code. Plan tasks, put them in order, and let Claude Code, Codex, GitHub Copilot, Antigravity, or local models (Ollama or vLLM via OpenCode) work through them. Pipelines and a review loop check the work before it reaches you, and the whole run stays visible in your editor.
+**A kanban board for your AI coding agents, inside VS Code.**
 
-## Board
+Plan the work as tasks, put them in order, and let Claude Code, Codex, GitHub Copilot, Antigravity or a local model work through them one after another. Reviewers check each result before it reaches you, and you can follow every run live, from your editor or your phone.
 
-Organize work as Backlog, Ready, In Progress, In Review, and Done. The **Ready** column is the run queue: its order is the run order. Each card shows its agent's activity, current step, questions, and final output as it works.
+- **[Install from the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=emberstone.tasker-ai)**
+- **[Install from Open VSX](https://open-vsx.org/extension/emberstone/tasker-ai)**
+- **[Get Tasker Pro](https://emberstone-studio.com/tasker/)**
 
-![The Tasker board with the queue running: task #1 in progress, three more waiting in Ready, and the chat docked on the right with its tuning menu open](img/tasker-1.5-board.png)
+<img src="img/store/tasker-1.5-board.png" width="830" alt="Tasker: a kanban board for your AI coding agents, inside VS Code. A laptop shows the board with the run queue going: task #1 in progress on its second review round, three more tasks queued in Ready, and the chat docked on the right. The Tasker robot stands in front of the laptop">
 
-## Agents
-
-The **Agents** tab has three sections:
-
-- **Roles** — the kind of work an agent does, such as Coder or Reviewer, and which model it uses. Use the built-in Researcher, Coder, Designer, Reviewer, Writer, and Tasker roles, or create your own.
-- **Drivers** — the coding agents Tasker runs: Claude Code, Codex, Antigravity, GitHub Copilot, or local models through OpenCode.
-- **Models** — every model your connected drivers offer, local and cloud.
-
-![The Agents tab: Role cards with their assigned models, Driver cards for Claude, Codex, Antigravity, Copilot and OpenCode, and the Models catalog](img/tasker-1.5-agents.png)
-
-## Performance
-
-The **Performance** tab shows how your agents are doing over time: how much work gets done, how often it passes review, how long each role takes, and how work flows between roles.
-
-![The Performance tab: work status, pass and re-do rates, weekly throughput, how long each role takes, a task-flow chart between roles, and a table of tasks with tokens and last output](img/tasker-1.5-performance.png)
+- **Queue it and walk away.** Order the Ready column and press Run. Tasker works down the list.
+- **Every agent you already use.** Claude Code, Codex, Copilot, Antigravity, and Ollama or vLLM through OpenCode.
+- **Checked before you see it.** A Reviewer sends work back with notes until it passes.
+- **Nothing hidden.** Watch an agent's plan and output as it works.
+- **All your projects, anywhere.** One Hub for every project, on your desktop or your phone.
+- **Your machine, your data.** Boards are plain files in your project, and voice never leaves your computer.
 
 ## Run queue
 
-The run bar at the top of Ready holds **Run**, **Sequential** or **Parallel** (Pro), **Pause** and **Stop**. While a run is going, the header shows its progress and the task running now, even when the board is out of view. Click it to open the same queue as a dropdown from any tab.
+The Ready column is your run queue: its order is the run order. Press **Run** and Tasker works through it, one task at a time or several in **Parallel** (Pro). **Pause** keeps a task's work so **Resume** picks up where it stopped, and you can drag tasks to reorder the queue while it runs. The header shows the queue from any tab.
 
-<img src="img/tasker-1.5-run-queue.png" width="400" alt="The Run queue dropdown under the header button: task #1 running with a progress bar, and three queued tasks below it with their run order, Run buttons and reorder arrows">
+<img src="img/store/tasker-1.5-run-queue.png" width="830" alt="Line up the work and let it run. Order the Ready column, press Run, and Tasker does the rest. A laptop shows the board, with the header's run queue dropdown enlarged beside it: Sequential, Pause and Stop at the top, task #1 running with a progress bar, and three queued tasks below it with their run order, reorder arrows and Run buttons">
 
-- Cards under **Queued** carry their queue number. Drag them, or use the keyboard, to reorder.
-- **Not queued** keeps a task in Ready without running it. Use ⊖ and **+ Queue** to move tasks between the two.
-- **Pause** stops the running task but keeps it In Progress with its work; **Resume** picks it up where it left off, then carries on with the queue. **Stop** ends the run and returns the task to Ready.
-- If your order looks wrong for what the tasks contain, Tasker proposes a new order and waits for you to approve or dismiss it.
+[More about the run queue](https://emberstone-studio.com/tasker/docs/run-queue)
+
+## Roles, drivers and models
+
+Give each kind of work a **Role**: Researcher, Coder, Designer, Reviewer, Writer, or one you make yourself. Connect the coding agents you already have as **Drivers**: Claude Code, Codex, GitHub Copilot, Antigravity, or local models through OpenCode. Then pick a **Model** for each Role from everything your drivers offer.
+
+<img src="img/store/tasker-1.5-agents.png" width="830" alt="The right agent for every job. A role for every task, with the agents you already use. A laptop shows the Agents tab, with two parts enlarged: the Coder Role card on Sonnet 5 working on a task, and the Claude, Codex and Antigravity Driver cards, all connected">
+
+[Roles](https://emberstone-studio.com/tasker/docs/roles) · [Models and drivers](https://emberstone-studio.com/tasker/docs/models-and-drivers) · [Local models with OpenCode](https://emberstone-studio.com/tasker/docs/local-models-with-opencode)
+
+## Pipelines and the review loop
+
+Pick Roles in order to build a pipeline, such as Coder then Reviewer. Each step gets the last one's output. Turn on the **Review loop** and the Reviewer sends the task back to the Coder with its notes until it approves. If it still hasn't approved after the limit you set (3 by default), the task lands in In Review marked **Not approved**, and the queue waits for you.
+
+<img src="img/store/tasker-1.5-pipeline.png" width="830" alt="Reviewed before it reaches you. Set up one-click reviewer pipelines that validate all work before handing it back to you. A laptop shows a task's detail view, with the dialog enlarged: the pipeline picker lists Coder as step 1 and Reviewer as step 2, and the pill row shows Coder → Reviewer and Review loop · max 3">
+
+[Pipelines and the review loop](https://emberstone-studio.com/tasker/docs/pipelines-and-review-loop)
 
 ## Watch Live
 
-Open a running task and its **Watch Live** tab follows the agent's plan and output as it works. To run one task outside the queue, use **Run Now** in its detail view or the ▶ button on its Ready card.
+Open a running task and **Watch Live** follows the agent's plan, its tool calls and its output as they happen. No guessing whether it's stuck or still working.
 
-![A running task's detail view on the Watch Live tab, with the agent's plan and its output streaming](img/tasker-1.5-watch-live.png)
+<img src="img/store/tasker-1.5-watch-live.png" width="830" alt="See exactly what an agent is doing: its plan, its tool calls and its output, as they happen. A laptop shows a running task's Watch Live tab, with two parts enlarged: the agent's four-step plan with two steps done, and its live output listing each tool it used">
 
-## Chat
+[Watch Live](https://emberstone-studio.com/tasker/docs/watch-live)
 
-On the board, the Tasker robot in the header opens chat. Drag it to a board edge to dock chat as a pane, or anywhere else to open it as a window. A badge on the robot counts anything that needs you, and right-clicking it gives a quick menu with placement, Restart and Shut down.
+## Chat and the prompt library
 
-<p>
-  <img src="img/tasker-1.5-chat-greeting.png" width="400" alt="The chat window opened from the header robot, showing its greeting">
-  <img src="img/tasker-1.5-chat-table.png" width="400" alt="The chat window answering a question with a table">
-</p>
+Chat is the lead assistant for your workspace. Ask what's happening, have it break a feature into tasks in a sensible order, answer questions agents ask, and approve commits or pull requests when they're ready. The prompt library keeps the requests you make often one click away, and with Pro you can talk to any Role directly.
 
-Chat is your assistant for the workspace and the lead that hands work to the other roles. Use it to:
+<img src="img/store/tasker-1.5-chat.png" width="830" alt="Ask, plan, and hand off from the chat. One-click prompt library and agent switching. Chat with multiple agents in the same thread. A laptop shows the chat docked on the right, with two menus enlarged: the prompt library with built-in prompts such as Give me a status report and Create a pull request, and the tuning menu with a Role list from Tasker to Writer and Length and Effort sliders">
 
-- Ask what is happening on the board.
-- Create, update, or summarize tasks.
-- Answer questions agents ask while they work.
-- Read summaries of finished runs.
-- Approve or deny sensitive actions such as commits, PRs, or release steps when requested.
+[Chat](https://emberstone-studio.com/tasker/docs/chat) · [Prompt library](https://emberstone-studio.com/tasker/docs/prompt-library)
 
-Replies can include formatted text and tables. Chats are saved with the workspace, so Tasker remembers earlier conversations. The settings button under the message box sets reply length and effort, and with Pro lets you talk to any role directly.
+## Project Hub
 
-> **Tip:**
-> For larger changes, start in the chat panel before creating cards manually. Tell Tasker what you want to accomplish and ask it to break the work into tasks in a proposed run order. Review the plan, adjust anything that looks wrong, then run the queue.
+The Project Hub (Pro) shows every Tasker project on your computer: what's running, what's queued, what's waiting for review, and how much got done this week. Run, pause and reorder any project's queue without switching windows.
 
-### Voice and audio
+<img src="img/store/tasker-1.5-hub.png" width="830" alt="Every project in one place. See what is running and what needs your attention across all your projects. A laptop shows the Hub, with totals across four projects, pass and re-do rates, done per project, a throughput chart and a card per project, beside a phone showing two of the project cards: Field Notes with its queue idle and four tasks, and Basecamp Site offline with one task ready">
 
-Tasker can listen and speak, entirely on your machine:
+[Project Hub](https://emberstone-studio.com/tasker/docs/project-hub)
 
-- **Dictation** — speak instead of typing (Whisper).
-- **Read aloud** — hear replies spoken (Piper voices).
-- Uses your graphics card to speed this up when it can.
+## Remote access
 
-Voice never leaves your machine. Tasker downloads the voice files the first time you use them.
+Pair your phone once and open your boards and the Hub from anywhere (Pro). You choose the connection: VS Code port forwarding, Tailscale or your home network. Only devices you pair and allow can get in, and no Emberstone server is in the path. VS Code's relay can read board traffic in transit, so use Tailscale if that matters to you.
 
-## Pipelines and review loop
+<img src="img/store/tasker-1.5-phone.png" width="830" alt="Check in on the go. All your boards, accessible from any of your devices. A phone shows the board's Ready column, with the run bar at Running #1 with Sequential, Pause and Stop, and three queued tasks">
 
-Pipelines let one task move through multiple roles automatically. For example:
+[Remote access](https://emberstone-studio.com/tasker/docs/remote-access)
 
-1. Researcher gathers context.
-2. Coder implements the change.
-3. Reviewer checks the result.
+## Usage and quota
 
-Each step receives the prior step's output, and the task moves to **In Review** after the final step.
+The usage ring in the header shows how much of each provider's limit you've used, one arc per provider. Click it for every limit, when it resets, and a link to the provider's usage page.
 
-Turn on **Review loop** in a task's options to have the Reviewer check the work at the end (Tasker adds a Reviewer step if the pipeline doesn't have one). If the reviewer requests changes, the task goes back to its first step with the feedback, and nothing queued after it starts until the loop ends. If the reviewer still hasn't approved after 3 rounds (configurable), the task moves to In Review marked **Not approved** and the queue waits for your decision.
+<img src="img/store/tasker-1.5-usage.png" width="830" alt="Know how much quota you have left: every provider's limits, and when each one resets. A laptop shows the board, with the usage popover enlarged beside it: Claude session limit 78% used, resetting in 2 hours; weekly limits for Claude and Codex; and a local Ollama model that reports no quota">
 
-## Get started
+[Usage and quota](https://emberstone-studio.com/tasker/docs/usage-and-quota)
 
-### Requirements
+## Metrics
 
-- VS Code 1.74 or newer.
-- To run tasks, at least one coding agent installed and signed in: Claude Code, Codex, GitHub Copilot, Antigravity, or OpenCode with Ollama or vLLM.
+The Metrics tab shows how much work gets done each day, how often it passes review the first time, how often it has to be redone, how long each Role takes, and how work flows between Roles.
 
-Tasker can still be used as a personal project task board without running agents.
+<img src="img/store/tasker-1.5-metrics.png" width="830" alt="Measure how well it's going: pass rates, re-dos, throughput and time per Role. A laptop shows the Metrics tab with work status, pass and re-do rates, throughput, time per Role, a task-flow chart and a task table, with work status and quality enlarged: 71% pass rate and 33% re-do rate">
 
-### Install
+## Voice
 
-**From the Marketplace:**
+Dictate to chat and have replies read aloud. Speech recognition (Whisper) and voices (Piper) run on your computer after a one-time download of the voice files. They use your graphics card when they can, and audio never leaves your machine.
 
-1. Open the VS Code Extensions view.
-2. Search for **Tasker Emberstone**.
-3. Install the extension from **Emberstone Studio**.
-4. Reload VS Code if prompted.
+<img src="img/store/tasker-1.5-voice.png" width="830" alt="Talk instead of type. Conversational dictation and read-aloud that never leave your computer. A laptop shows Settings, with the voice section enlarged: Conversation turned on with the English speech model and a voice installed, and Hardware acceleration on with the Vulkan accelerator installed">
 
-**From a VSIX:**
-
-1. Download `Tasker.zip` from the [latest release](https://github.com/Emberstone-Studio/Tasker/releases/latest) and unzip it.
-2. In VS Code, open **Extensions → ... → Install from VSIX...**.
-3. Select the `tasker-X.X.X.vsix` file from the unzipped folder.
-4. Reload VS Code if prompted.
-
-### Start Tasker
-
-Open a folder or workspace in VS Code, then use one of these options:
-
-- Click the **Tasker** robot in the status bar, then **Open in VS Code** or **Open in Browser**. The same menu stops Tasker.
-- Run **Tasker: Open Board** from the command palette.
-
-<img src="img/tasker-1.5-status-bar-menu.png" alt="The Tasker status bar menu: Open in VS Code, Open in Browser and Stop Server, above the robot icon in the status bar">
-
-The first time you open Tasker in a workspace, it creates a `.tasker/` folder there for your tasks, chats and roles.
-
-The first time, Tasker also opens a short setup to connect an agent such as Claude Code or Codex. Every role starts on that agent's default model, and you can change any of them later in the **Agents** tab. If you skip setup, chat and task runs show a reminder until an agent is connected.
-
-### Basic workflow
-
-1. Create tasks in **Backlog** or **Ready**.
-2. Add clear task descriptions; these become the agent instructions.
-3. Choose a role, model, priority, label, epic, or pipeline if needed.
-4. Order **Ready** the way you want the work to run, then press **Run** on its run bar.
-5. Watch progress on the board while agents work.
-6. Review completed tasks in **In Review**.
-7. Move accepted work to **Done**, or comment and move it back to **Ready**.
+[Voice](https://emberstone-studio.com/tasker/docs/voice)
 
 ## Free and Pro
 
-Tasker is free to install and use.
+Tasker is free to install and use. Pro adds more agents at once, more control over models, and more places to work from. Try Pro free for 14 days, no card needed. Pro is a one-time purchase, not a subscription.
 
-- **Free** runs tasks one at a time with the agent you choose, in one open Tasker workspace at a time.
-- **Pro** adds a different model for each role or task, automatic fallback to another model, chat with each role directly, parallel runs, and several Tasker workspaces open at once.
+| | Free | Pro |
+|---|:---:|:---:|
+| Board, run queue, Watch Live, Metrics, usage ring and voice | ✓ | ✓ |
+| Chat with Tasker and the prompt library | ✓ | ✓ |
+| Models | One model for every task, from a subscription agent (Claude Code, Codex, Copilot, Antigravity) or a local model | Any connected model, including paid API providers |
+| A different model for each Role or task | | ✓ |
+| Tasker picks the model for each task | | ✓ |
+| Run queued tasks | One at a time | One at a time or in Parallel |
+| Agents hand work to other agents | | ✓ |
+| Chat directly with any Role | | ✓ |
+| Projects open at once | One | As many as you like |
+| Project Hub | | ✓ |
+| Remote access from your phone or another computer | | ✓ |
 
-[Get Tasker Pro](https://emberstone-studio.com/tasker/)
+If Pro ends, Tasker goes back to Free and keeps your tasks, Roles and settings. Pro choices pause and come back when you renew.
 
-## Local models with OpenCode
+[Get Tasker Pro](https://emberstone-studio.com/tasker/) · [Free and Pro in detail](https://emberstone-studio.com/tasker/docs/pro-features)
 
-To use models you run yourself, install [OpenCode](https://opencode.ai/) and start Ollama or vLLM with a model that supports tool use. Then press **Validate & connect** on the **Local Models · OpenCode** card in the **Agents** tab.
+## Get started
 
-The model can run on the same machine or another one. Either way, the agent reads and edits files on the machine running Tasker. Tasker asks you to confirm before it uses a server on your network or the internet, and running a model locally does not on its own keep everything offline.
+You need VS Code 1.74 or newer. To run tasks, install and sign in to at least one coding agent: Claude Code, Codex, GitHub Copilot, Antigravity, or OpenCode with Ollama or vLLM. Without one, Tasker still works as a task board.
 
-## Privacy and permissions
+1. Install **Tasker** by Emberstone Studio from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=emberstone.tasker-ai) or [Open VSX](https://open-vsx.org/extension/emberstone/tasker-ai) (for VS Code forks such as Cursor and VSCodium), or from a VSIX on the [releases page](https://github.com/Emberstone-Studio/Tasker/releases/latest).
+2. Open a folder, then click the **Tasker** robot in the status bar and choose **Open in VS Code**.
+3. Connect an agent in the short setup that opens the first time.
+4. Add a task to **Ready** and press **Run**.
 
-Your board lives in your workspace, and you decide what agents are allowed to do.
+<img src="img/tasker-1.5-status-bar-menu.png" alt="The Tasker status bar menu: Open in VS Code, Open in Browser and Stop Server, above the robot icon in the status bar">
 
-- Tasks, chats and roles are stored in `.tasker/` in your workspace.
-- Tasker's settings and saved keys are stored in your user folder, not the workspace.
-- You can allow or block agents reading files, editing files, running terminal commands, using the web, using MCP tools and connected services, and handing work to other agents.
-- Voice always runs on your machine.
+[Read the full guide](https://emberstone-studio.com/tasker/docs/)
 
-> **Important:**
-> Tasker runs real coding agents that change your files. Check which agents and permissions are set up before using it on a sensitive repository.
+## Privacy
 
-## Commands
+Your tasks, chats and roles are plain files in your project's `.tasker/` folder, and voice never leaves your computer. You choose what agents may read, edit, run and connect to. [Permissions](https://emberstone-studio.com/tasker/docs/settings#permissions) · [Where Tasker keeps your data](https://emberstone-studio.com/tasker/docs/data-locations)
 
-Tasker contributes these VS Code commands:
+[Privacy policy](https://emberstone-studio.com/tasker/docs/privacy-policy) · [Terms of service](https://emberstone-studio.com/tasker/docs/terms-of-service)
 
-| Command | Purpose |
-|---|---|
-| **Tasker: Open Board** | Open the Tasker board in VS Code |
-| **Tasker: Open in Browser** | Open the board in your browser |
-| **Tasker: Start Server** | Start the Tasker server in the current workspace |
-| **Tasker: Stop Server** | Stop the Tasker server in the current workspace |
-
-## Data locations
-
-| Location | Purpose |
-|---|---|
-| `.tasker/chats/` | Your chats in this workspace |
-| `.tasker/roles/` | Your roles and what each one has learned about the project |
-| `.tasker/tasks/` | Your tasks and their attachments |
-| `~/.tasker/models/` | Details of the models you have connected |
-| `~/.tasker/workspaces/` | Agent run logs and other files Tasker needs while running, kept per workspace |
-| `~/.tasker/settings.json` | Tasker's settings, including agent permissions |
-| `~/.tasker/whisper/` | Downloaded voice dictation files |
-| `~/.tasker/piper/` | Downloaded read-aloud voices |
-
-The `.tasker/` folder is plain text, so you can read it, back it up, or commit it with your project. The **Commit Tasker to Git** setting is on by default: it lets Git see that folder, but Tasker never makes commits for you. Turn it off and Git ignores `.tasker/` entirely. Run logs and other files under `~/.tasker/` are never part of your repository.
+> **Important:** Tasker runs real coding agents that change your files. Check which agents and permissions are set up before using it on a sensitive repository.
 
 ---
+
+Tasker for VS Code is an Emberstone Studio AI agent task board. It is not affiliated with the Android automation application of the same name.
 
 *Patent Pending — US Application 64/076,775 · © 2026 [Emberstone Studio](https://emberstone-studio.com/)*
