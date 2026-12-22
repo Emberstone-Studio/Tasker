@@ -99,7 +99,7 @@ Dictate to chat and have replies read aloud. Speech recognition (Whisper) and vo
 
 ## Free and Pro
 
-Tasker is free to install and use. Pro adds more agents at once, more control over models, and more places to work from. Try Pro free for 14 days, no card needed. Pro is a one-time purchase, not a subscription.
+Tasker is free to install and use. Pro adds more agents at once, more control over models, and more places to work from. Try Pro free for 14 days, no card needed. Pro is a subscription, billed monthly or yearly for each person, and you can cancel at any time.
 
 | | Free | Pro |
 |---|:---:|:---:|
