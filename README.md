@@ -136,8 +136,6 @@ You need VS Code 1.74 or newer. To run tasks, install and sign in to at least on
 
 Your tasks, chats and roles are plain files in your project's `.tasker/` folder, and voice never leaves your computer. You choose what agents may read, edit, run and connect to. [Permissions](https://emberstone-studio.com/tasker/docs/settings#permissions) · [Where Tasker keeps your data](https://emberstone-studio.com/tasker/docs/data-locations)
 
-To count active installs, Tasker sends one anonymous ping a day: a random ID, the Tasker version, editor, operating system, plan and which extension gallery your editor uses. No personal or project data is included. Nothing is sent while your editor's telemetry is off or while `tasker.usageReporting` is off, in VS Code Settings or the board's **Settings › About**; turning it off also deletes the ID. In editors built on VS Code, such as Cursor and Antigravity, use Tasker's setting to opt out reliably.
-
 [Privacy policy](https://emberstone-studio.com/tasker/docs/privacy-policy) · [Terms of service](https://emberstone-studio.com/tasker/docs/terms-of-service)
 
 > **Important:** Tasker runs real coding agents that change your files. Check which agents and permissions are set up before using it on a sensitive repository.
